@@ -1,11 +1,125 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Gjej fushen tende te futbollit, basketbollit ose tenisit dhe planifiko lojen e radhes me shoqerine.">
+    <title>SportBook | Rezervimi i fushave sportive</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
-    
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="index.html" aria-label="SportBook - Ballina">Sport<span>Book</span></a>
+            <nav aria-label="Navigimi kryesor">
+                <ul class="nav-links">
+                    <li><a class="active" href="index.html" aria-current="page">Ballina</a></li>
+                    <li><a href="bookings.html">Rezervimet</a></li>
+                    <li><a href="account.html">Llogaria</a></li>
+                    <li><a href="login.html">Kyçu</a></li>
+                    <li><a class="button button-small" href="register.html">Regjistrohu</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="eyebrow">Me shume loje. Me pak pritje.</p>
+                    <h1>Fusha jote.<br>Loja juaj.</h1>
+                    <p>Futboll me ekipin, basketboll me shoqerine apo nje ndeshje tenisi? Gjej fushen qe te pershtatet dhe planifiko takimin e radhes.</p>
+                    <div class="hero-actions">
+                        <a class="button" href="bookings.html">Rezervo nje fushe <span aria-hidden="true">&rarr;</span></a>
+                        <a class="text-link" href="#fushat">Shiko fushat</a>
+                    </div>
+                    <p class="hero-note">Futboll &nbsp; / &nbsp; Basketboll &nbsp; / &nbsp; Tenis</p>
+                </div>
+                <figure class="hero-image">
+                    <img src="assets/images/football.jpg" alt="Pamje nga afer e barit te gjelber dhe vijes se bardhe te nje fushe sportive" width="1400" height="933">
+                    <figcaption>Gjej vendin per ndeshjen e radhes.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="fields-section container" id="fushat" aria-labelledby="fields-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Zgjidh sportin tend</p>
+                    <h2 id="fields-title">Nje fushe per çdo loje</h2>
+                </div>
+                <p>Mblidhe ekipin. Ne te ndihmojme te gjesh vendin.</p>
+            </div>
+
+            <div class="field-list">
+                <article class="field-card">
+                    <img src="assets/images/football.jpg" alt="Bar i gjelber me vije te bardhe ne nje fushe futbolli" width="1400" height="933" loading="lazy">
+                    <div class="field-content">
+                        <span class="sport-label">Futboll</span>
+                        <h3>Arena e Futbollit</h3>
+                        <p class="field-location">Prishtine, Kosove</p>
+                        <p>Hapesire per ndeshje me ekipin dhe stervitje ne grup.</p>
+                        <div class="field-bottom">
+                            <p class="field-price"><strong>30 €</strong> / ore</p>
+                            <a class="button button-small" href="bookings.html" aria-label="Rezervo fushen e futbollit">Rezervo <span aria-hidden="true">&rarr;</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="field-card">
+                    <img src="assets/images/basketball.jpg" alt="Kosh basketbolli dhe top gjate nje gjuajtjeje" width="1000" height="667" loading="lazy">
+                    <div class="field-content">
+                        <span class="sport-label">Basketboll</span>
+                        <h3>Qendra e Basketbollit</h3>
+                        <p class="field-location">Prizren, Kosove</p>
+                        <p>Vendi per gjuajtjet e tua dhe nje ndeshje me shoqerine.</p>
+                        <div class="field-bottom">
+                            <p class="field-price"><strong>20 €</strong> / ore</p>
+                            <a class="button button-small" href="bookings.html" aria-label="Rezervo fushen e basketbollit">Rezervo <span aria-hidden="true">&rarr;</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="field-card">
+                    <img src="assets/images/tennis.jpg" alt="Lojtar duke sherbyer ne nje fushe tenisi me dhe te kuq" width="1000" height="667" loading="lazy">
+                    <div class="field-content">
+                        <span class="sport-label">Tenis</span>
+                        <h3>Klubi i Tenisit</h3>
+                        <p class="field-location">Peje, Kosove</p>
+                        <p>Per nje duel miqesor ose per te permiresuar sherbimin tend.</p>
+                        <div class="field-bottom">
+                            <p class="field-price"><strong>15 €</strong> / ore</p>
+                            <a class="button button-small" href="bookings.html" aria-label="Rezervo fushen e tenisit">Rezervo <span aria-hidden="true">&rarr;</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p class="demo-note">Fushat dhe vendndodhjet jane shembuj demonstrues. Çmimet jane orientuese per nje ore; fotografite jane ilustruese.</p>
+        </section>
+
+        <section class="how-section" aria-labelledby="how-title">
+            <div class="container">
+                <p class="eyebrow">Nga ideja te loja</p>
+                <h2 id="how-title">Si funksionon?</h2>
+                <ol class="steps">
+                    <li><span class="step-number" aria-hidden="true">01</span><h3>Zgjidh fushen</h3><p>Gjej sportin dhe vendndodhjen qe te pershtaten.</p></li>
+                    <li><span class="step-number" aria-hidden="true">02</span><h3>Cakto orarin</h3><p>Vazhdo te Rezervimet per te zgjedhur daten dhe oren.</p></li>
+                    <li><span class="step-number" aria-hidden="true">03</span><h3>Mblidhe ekipin</h3><p>Fto shoqerine dhe behu gati per ndeshjen.</p></li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a class="logo" href="index.html">Sport<span>Book</span></a>
+                <p>Vendi ku fillon loja juaj.</p>
+            </div>
+            <p>&copy; 2026 SportBook. Projekt studentor.</p>
+        </div>
+    </footer>
 </body>
 </html>

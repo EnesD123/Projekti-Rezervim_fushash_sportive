@@ -1,0 +1,199 @@
+/* Hero */
+.hero {
+    padding: 4rem 0;
+    background-color: #101e27;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.hero-text {
+    flex: 1 1 300px;
+}
+
+.hero h1 {
+    margin-bottom: 1.25rem;
+    font-size: 3.5rem;
+    letter-spacing: -2px;
+}
+
+.hero-text > p {
+    max-width: 470px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1.75rem;
+}
+
+.text-link {
+    color: #69cfbd;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.hero-text .hero-note {
+    margin-top: 1.75rem;
+    color: #a7b8c5;
+    font-size: 1rem;
+}
+
+.hero-image {
+    flex: 1 1 320px;
+    overflow: hidden;
+    border-radius: 14px;
+    background-color: #183a3a;
+    border: 1px solid #31524e;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.hero-image figcaption {
+    padding: 0.9rem 1.25rem;
+    color: #f1f6f8;
+    font-size: 1rem;
+}
+
+/* Fushat */
+.fields-section {
+    padding-top: 4rem;
+    padding-bottom: 3.5rem;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.section-heading > p {
+    max-width: 290px;
+    color: #a7b8c5;
+    font-size: 1rem;
+}
+
+.field-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.field-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 280px;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #2a3d49;
+    border-radius: 12px;
+    background-color: #15232e;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.field-card > img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.field-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 1.4rem;
+}
+
+.sport-label {
+    align-self: flex-start;
+    margin-bottom: 0.9rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 4px;
+    background-color: #1c3c3b;
+    color: #8bddcb;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.field-location {
+    margin: 0.5rem 0 0.75rem;
+    color: #a7b8c5;
+    font-size: 1rem;
+}
+
+.field-content > p {
+    font-size: 1rem;
+}
+
+.field-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: auto;
+    padding-top: 1.4rem;
+}
+
+.field-price {
+    color: #a7b8c5;
+    font-size: 1rem;
+}
+
+.field-price strong {
+    color: #f1f6f8;
+    font-size: 1.3rem;
+}
+
+.demo-note {
+    margin-top: 1.5rem;
+    color: #a7b8c5;
+    font-size: 1rem;
+}
+
+/* Hapat */
+.how-section {
+    padding: 3rem 0;
+    background-color: #101e27;
+    border-top: 1px solid #2a3d49;
+}
+
+.steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+    list-style: none;
+}
+
+.steps li {
+    flex: 1 1 240px;
+}
+
+.step-number {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: #69cfbd;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.steps p {
+    margin-top: 0.6rem;
+    color: #a7b8c5;
+    font-size: 1rem;
+}
