@@ -8,7 +8,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    color: #c4d0d8;
+    color: #f1f6f8;
     background-color: #0c141b;
 }
 
@@ -22,10 +22,10 @@ a {
     text-decoration: none;
 }
 
-a:focus {
+/* a:focus {
     outline: 3px solid #edbd72;
     outline-offset: 4px;
-}
+} */
 
 .container {
     width: 90%;
@@ -87,7 +87,7 @@ h3 {
 .button {
     display: inline-block;
     padding: 0.85rem 1.4rem;
-    border: 1px solid #348c7f;
+    border: 1px solid #1f6f64;
     border-radius: 7px;
     background-color: #1f6f64;
     color: #ffffff;
@@ -97,7 +97,7 @@ h3 {
 
 .button:hover, .nav-links .button:hover {
     background-color: #185b53;
-    border-color: #69cfbd;
+    border-color: #185b53;
     color: #ffffff;
 }
 
@@ -124,4 +124,16 @@ h3 {
 
 .site-footer p {
     font-size: 1rem;
+}
+
+.Title{
+    font-size: 35px;
+    font-weight: bold;
+    color: #f1f6f8;
+}
+
+.DividingLine{
+    width: 1px;
+    border-radius: 20px;
+    background-color: #f1f6f8;
 }

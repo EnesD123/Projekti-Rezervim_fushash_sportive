@@ -1,0 +1,85 @@
+.MyAccountMain{
+    padding: 50px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.ProfileTopSection{
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.ProfileTopSection img{
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+}
+
+.ProfileTopText{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ProfileTopText p{
+    color: #bac0c2;
+}
+
+.ProfileTopText img{
+    width: 70px;
+    height: 70px;
+}
+
+.ProfileBottomSection{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-top: 30px;
+}
+
+.ProfileBottomSection h3{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.ProfileBottomText{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ProfileBottomParagraph{
+    display: flex;
+    gap: 10px;
+    font-size: 18px;
+    color: #bac0c2;
+}
+
+.ProfileBottomParagraph span{
+    font-weight: 600;
+    color: #f1f6f8;
+}
+
+.ProfileBottomTitle{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.ProfileBottomTitle span{
+    cursor: pointer;
+}
+
+.profileButton{
+    width: 150px;
+    font-size: 16px;
+    background-color: rgb(220, 54, 71);
+    border: none;
+}
+
+.profileButton:hover{
+    background-color: rgb(152, 46, 56);
+}

@@ -1,0 +1,46 @@
+.BookingsMain{
+    padding: 50px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.TabsTextSection{
+    display: flex;
+    gap: 20px;
+}
+
+.TabsTextSection p{
+    font-size: 18px;
+    color: #7f9197;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.TabActive{
+    color: #f1f6f8 !important;
+}
+
+.BookingTabsSection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.material-symbols-outlined{
+    cursor: pointer;
+}
+
+.BookingCardsSection{
+    width: 100%;
+    display: flex;
+}
+
+.bookingButton{
+    background-color: rgb(220, 54, 71);
+    border: none;
+}
+
+.bookingButton:hover{
+    background-color: rgb(152, 46, 56);
+}

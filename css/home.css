@@ -66,7 +66,6 @@
     font-size: 1rem;
 }
 
-/* Fushat */
 .fields-section {
     padding-top: 4rem;
     padding-bottom: 3.5rem;
@@ -165,7 +164,6 @@
     font-size: 1rem;
 }
 
-/* Hapat */
 .how-section {
     padding: 3rem 0;
     background-color: #101e27;
@@ -196,4 +194,8 @@
     margin-top: 0.6rem;
     color: #a7b8c5;
     font-size: 1rem;
+}
+
+.HomeHeroSpan{
+    color: #8bddcb;
 }
