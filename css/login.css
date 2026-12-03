@@ -1,0 +1,91 @@
+.LoginMain{
+    padding: 50px 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.LoginSection{
+    width: 450px;
+    max-width: 100%;
+    padding: 30px;
+    background-color: #15232e;
+    border: 1px solid #2a3d49;
+    border-radius: 12px;
+}
+
+.LoginTitleSection{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.LoginTitleSection p, .LoginRegister, .LoginNote{
+    color: #bac0c2;
+}
+
+.LoginForm{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.LoginField{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.LoginField label{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.LoginField input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #7f9197;
+    border-radius: 7px;
+    background-color: #0c141b;
+    color: #f1f6f8;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.LoginField input::placeholder{
+    color: #bac0c2;
+}
+
+.LoginField input:focus{
+    outline: 2px solid #8bddcb;
+    outline-offset: 2px;
+}
+
+.LoginField input[aria-invalid="true"]{
+    border-color: #ff9da7;
+}
+
+.LoginError{
+    color: #ff9da7;
+    font-size: 16px;
+}
+
+.LoginButton{
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.LoginRegister, .LoginSuccess, .LoginNote{
+    margin-top: 20px;
+}
+
+.LoginRegister a, .LoginSuccess a{
+    color: #8bddcb;
+    text-decoration: underline;
+}
+
+.LoginSuccess{
+    color: #8bddcb;
+}
