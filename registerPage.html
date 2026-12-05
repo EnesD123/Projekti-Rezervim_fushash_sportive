@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SportBook | Regjistrohu</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/registerPage.css" />
+    <link rel="stylesheet" href="css/login.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="logo" href="index.html" aria-label="SportBook - Ballina"
+          >Sport<span>Book</span></a
+        >
+        <nav aria-label="Navigimi kryesor">
+          <ul class="nav-links">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="bookingsPage.html">Rezervimet</a></li>
+            <li><a href="myAccountPage.html">Llogaria</a></li>
+            <li><a href="login.html">Kyçu</a></li>
+            <li>
+              <a class="button button-small" href="registerPage.html"
+                >Regjistrohu</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container RegisterMain">
+      <section class="RegisterTitleSection">
+        <h1 class="Title">Regjistrohu</h1>
+      </section>
+
+      <form
+        class="RegisterInputSection"
+        id="RegisterForm"
+        method="post"
+        novalidate
+      >
+        <div class="RegisterInputGroup LoginField">
+          <label for="EmriInput">Emri</label>
+          <input
+            type="text"
+            placeholder="Vendos emrin tënd"
+            name="Emri"
+            id="EmriInput"
+            aria-describedby="EmriError"
+            required
+          />
+          <small
+            class="RegisterError"
+            id="EmriError"
+            aria-live="polite"
+          ></small>
+        </div>
+
+        <div class="RegisterInputGroup LoginField">
+          <label for="EmailInput">Email</label>
+          <input
+            type="email"
+            placeholder="Vendos emailin tënd"
+            name="Email"
+            id="EmailInput"
+            aria-describedby="EmailError"
+            required
+          />
+          <small
+            class="RegisterError"
+            id="EmailError"
+            aria-live="polite"
+          ></small>
+        </div>
+
+        <div class="RegisterInputGroup LoginField">
+          <label for="PasswordInput">Fjalëkalimi</label>
+          <input
+            type="password"
+            placeholder="Vendos fjalëkalimin tënd"
+            name="Password"
+            id="PasswordInput"
+            aria-describedby="PasswordError"
+            required
+          />
+          <small
+            class="RegisterError"
+            id="PasswordError"
+            aria-live="polite"
+          ></small>
+        </div>
+
+        <div class="RegisterInputGroup LoginField">
+          <label for="KonfirmoPasswordInput">Konfirmo fjalëkalimin</label>
+          <input
+            type="password"
+            placeholder="Konfirmo fjalëkalimin"
+            name="KonfirmoPassword"
+            id="KonfirmoPasswordInput"
+            aria-describedby="KonfirmoPasswordError"
+            required
+          />
+          <small
+            class="RegisterError"
+            id="KonfirmoPasswordError"
+            aria-live="polite"
+          ></small>
+        </div>
+
+        <fieldset class="RegisterInputGroup LoginField">
+          <legend>Sporti i preferuar</legend>
+
+          <div class="RegisterCheckBoxSection">
+            <div class="RegisterCheckBox">
+              <label for="FootballCheck">Football</label>
+              <input
+                type="checkbox"
+                name="FootballCheck"
+                id="FootballCheck"
+                aria-describedby="SportError"
+              />
+            </div>
+
+            <div class="RegisterCheckBox">
+              <label for="BasketballCheck">Basketball</label>
+              <input
+                type="checkbox"
+                name="BasketballCheck"
+                id="BasketballCheck"
+                aria-describedby="SportError"
+              />
+            </div>
+
+            <div class="RegisterCheckBox">
+              <label for="TenisCheck">Tenis</label>
+              <input
+                type="checkbox"
+                name="TenisCheck"
+                id="TenisCheck"
+                aria-describedby="SportError"
+              />
+            </div>
+          </div>
+
+          <small
+            class="RegisterError"
+            id="SportError"
+            aria-live="polite"
+          ></small>
+        </fieldset>
+
+        <section class="RegisterButtonSection">
+          <button class="button RegisterButton" type="submit">
+            Regjistrohu
+          </button>
+        </section>
+      </form>
+
+      <script src="js/registerPage.js" defer></script>
+    </main>
+  </body>
+</html>
