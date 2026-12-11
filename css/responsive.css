@@ -1,0 +1,170 @@
+@media(max-width: 1024px){
+    .header-content{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-content nav{
+        width: 100%;
+    }
+
+    .nav-links{
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a{
+        display: block;
+        padding: 10px;
+        min-height: 44px;
+    }
+
+    .hero{
+        padding: 40px 0px;
+    }
+
+    .hero-content{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .hero-text, .hero-image{
+        flex: auto;
+    }
+
+    .hero h1{
+        font-size: 48px;
+    }
+
+    .hero-image img{
+        height: 300px;
+    }
+
+    .section-heading{
+        align-items: flex-start;
+    }
+
+    .field-list{
+        gap: 24px 4%;
+    }
+
+    .field-list .field-card{
+        flex: 0 1 48%;
+    }
+
+    .footer-content{
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media(max-width: 600px){
+    .container{
+        width: 92%;
+    }
+
+    .nav-links{
+        gap: 10px;
+    }
+
+    .nav-links li{
+        flex: 0 1 46%;
+        text-align: center;
+    }
+
+    .hero{
+        padding: 30px 0px;
+    }
+
+    .hero h1{
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .hero-actions{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .hero-actions .text-link{
+        padding: 10px 0px;
+        text-align: center;
+    }
+
+    .hero-image img{
+        height: 220px;
+    }
+
+    .fields-section{
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .section-heading{
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .section-heading > p{
+        max-width: 100%;
+    }
+
+    .section-heading h2, .how-section h2{
+        font-size: 26px;
+    }
+
+    .field-list{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .field-list .field-card{
+        flex: auto;
+        width: 100%;
+    }
+
+    .field-list .field-content{
+        padding: 20px;
+    }
+
+    .field-list .field-card > img{
+        height: 200px;
+    }
+
+    .how-section{
+        padding: 30px 0px;
+    }
+
+    .steps{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .steps li{
+        flex: auto;
+    }
+
+    .footer-content{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .LoginMain{
+        padding: 30px 0px;
+    }
+
+    .LoginSection{
+        padding: 20px;
+    }
+
+    .LoginTitleSection .Title{
+        font-size: 30px;
+    }
+
+    .LoginForm{
+        gap: 15px;
+    }
+}
