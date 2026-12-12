@@ -5,39 +5,35 @@
     gap: 50px;
 }
 
-.TabsTextSection{
+.TabsTextSection {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 8px 20px;
 }
 
-.TabsTextSection p{
-    font-size: 18px;
-    color: #7f9197;
-    font-weight: 600;
+.TabsTextSection button {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #bac0c2;
+    font: inherit;
+    min-height: 44px;
     cursor: pointer;
 }
 
-.TabActive{
-    color: #f1f6f8 !important;
+.TabsTextSection button[aria-pressed="true"] {
+    color: #69cfbd;
+    border-color: currentColor;
 }
 
-.BookingTabsSection{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.CardsSectionContainer {
+    max-width: 400px;
 }
 
-.material-symbols-outlined{
+.bookingButton {
     cursor: pointer;
-}
-
-.BookingCardsSection{
-    width: 100%;
-    display: flex;
-}
-
-.bookingButton{
-    background-color: rgb(220, 54, 71);
+    min-height: 44px;
+    background-color: #b62c40;
     border: none;
 }
 

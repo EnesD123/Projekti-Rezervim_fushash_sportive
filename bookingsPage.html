@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,14 +7,16 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/bookingsPage.css">
     <link rel="stylesheet" href="css/home.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
 
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/navigation.js" defer></script>
+    <script src="js/bookingsPage.js" defer></script>
 </head>
 <body>
     <header class="site-header">
         <div class="container header-content">
             <a class="logo" href="index.html" aria-label="SportBook - Ballina">Sport<span>Book</span></a>
-            <nav aria-label="Navigimi kryesor">
+            <nav id="main-nav" aria-label="Navigimi kryesor">
                 <ul class="nav-links">
                     <li><a href="index.html" >Home</a></li>
                     <li><a class="active" href="bookingsPage.html" aria-current="page">Rezervimet</a></li>
@@ -31,28 +33,25 @@
             <h1 class="Title">Rezervimet</h1>
         </section>
 
-        <section class="BookingTabsSection">
-            <div class="TabsTextSection">
-                <p class="TabActive">Upcoming</p>
-                <p>Past</p>
-                <p>Cancelled</p>
-            </div>
-
-            <span class="material-symbols-outlined">search</span>
-        </section>
+        <div class="TabsTextSection" role="group" aria-label="Filtro rezervimet">
+            <button type="button" aria-pressed="true">Të gjitha</button>
+            <button type="button" aria-pressed="false">Aktive</button>
+            <button type="button" aria-pressed="false">Të anuluara</button>
+        </div>
 
         <section class="BookingCardsSection">
+            <p id="EmptyBookings" hidden>Nuk ka rezervime në këtë kategori.</p>
             <section class="CardsSectionContainer">
                 <div class="BookingCard field-card">
                     <img src="assets/images/football.jpg" alt="Bar i gjelber me vije te bardhe ne nje fushe futbolli" width="1400" height="933" loading="lazy">
                     <div class="field-content">
                         <span class="sport-label">Futboll</span>
                         <h3>Arena e Futbollit</h3>
-                        <p class="field-location">Prishtine, Kosove</p>
-                        <p>E rezervuar per: 23/12/2006</p>
+                        <p class="field-location">Prishtinë, Kosovë</p>
+                        <p><span id="BookingStatus" role="status">Rezervim shembull</span> · 23 dhjetor</p>
                         <div class="field-bottom">
-                            <p class="field-price"><strong>30 €</strong> / ore</p>
-                            <a class="button button-small bookingButton" href="bookings.html" aria-label="Rezervo fushen e futbollit">Anullo</a>
+                            <p class="field-price"><strong>30 €</strong> / orë</p>
+                            <button class="button button-small bookingButton" type="button">Anulo</button>
                         </div>
                     </div>
                 </div>

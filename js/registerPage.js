@@ -28,7 +28,13 @@ function validoSportet() {
     return kaSportTeZgjedhur;
 }
 
+const success = document.getElementById("RegisterSuccess");
+registerForm.addEventListener("input", () => {
+    success.hidden = true;
+});
+
 registerForm.addEventListener("submit", (event) => {
+    event.preventDefault();
     const fushat = [
         [emri, emri.value.trim() ? "" : "Shkruaj emrin tënd."],
         [email, email.validity.valueMissing
@@ -48,8 +54,8 @@ registerForm.addEventListener("submit", (event) => {
     const kaSportTeZgjedhur = validoSportet();
     const fushaMeGabim = fushat.find(([, mesazhi]) => mesazhi);
 
-    if (fushaMeGabim || !kaSportTeZgjedhur) {
-        event.preventDefault();
+    success.hidden = Boolean(fushaMeGabim || !kaSportTeZgjedhur);
+    if (success.hidden) {
         const inputPerFokus = fushaMeGabim ? fushaMeGabim[0] : sportet[0];
         inputPerFokus.focus();
     }

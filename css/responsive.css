@@ -1,22 +1,49 @@
+.menu-toggle {
+    display: none;
+}
+
 @media(max-width: 1024px){
-    .header-content{
-        flex-direction: column;
-        gap: 15px;
+    .header-content {
+        gap: 12px;
     }
 
-    .header-content nav{
+    .menu-toggle {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        color: #69cfbd;
+        border: 1px solid #36525f;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .menu-toggle[aria-expanded="true"] {
+        background: #152f34;
+    }
+
+    .menu-toggle[aria-expanded="false"] + nav {
+        display: none;
+    }
+
+    .header-content nav {
         width: 100%;
+        padding-top: 10px;
+        border-top: 1px solid #2a3d49;
     }
 
-    .nav-links{
-        justify-content: center;
-        gap: 15px;
+    .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
     }
 
-    .nav-links a{
+    .nav-links a {
         display: block;
         padding: 10px;
         min-height: 44px;
+        text-align: center;
     }
 
     .hero{
@@ -62,15 +89,6 @@
 @media(max-width: 600px){
     .container{
         width: 92%;
-    }
-
-    .nav-links{
-        gap: 10px;
-    }
-
-    .nav-links li{
-        flex: 0 1 46%;
-        text-align: center;
     }
 
     .hero{
@@ -166,5 +184,61 @@
 
     .LoginForm{
         gap: 15px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .BookingsMain, .MyAccountMain, .RegisterMain {
+        padding: 32px 0;
+        gap: 28px;
+    }
+
+    .ProfileBottomSection {
+        padding-top: 0;
+        gap: 16px;
+    }
+
+    .RegisterInputSection {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .TabsTextSection {
+        justify-content: space-between;
+        gap: 6px;
+    }
+
+    .CardsSectionContainer {
+        max-width: none;
+    }
+
+    .BookingCard .field-content {
+        padding: 16px;
+    }
+
+    .ProfileTopSection, .ProfileTopText {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .ProfileTopSection > img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .ProfileBottomParagraph {
+        flex-direction: column;
+        gap: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .ProfileBottomText {
+        gap: 14px;
+    }
+
+    .profileButton, .RegisterButton {
+        width: 100%;
     }
 }

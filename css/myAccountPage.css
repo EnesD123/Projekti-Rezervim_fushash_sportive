@@ -63,16 +63,6 @@
     color: #f1f6f8;
 }
 
-.ProfileBottomTitle{
-    display: flex;
-    align-items: center;
-    gap: 100px;
-}
-
-.ProfileBottomTitle span{
-    cursor: pointer;
-}
-
 .profileButton{
     width: 150px;
     font-size: 16px;

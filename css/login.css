@@ -89,3 +89,30 @@
 .LoginSuccess{
     color: #8bddcb;
 }
+
+.password-field {
+    position: relative;
+    min-width: 0;
+}
+
+.LoginField .password-field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 3rem;
+}
+
+.password-toggle {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 3rem;
+    border: 0;
+    background: transparent;
+    color: #72e9bd;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.password-toggle:hover {
+    color: #fff;
+}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,13 +7,14 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/myAccountPage.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=edit_square" />
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/navigation.js" defer></script>
 </head>
 <body>
     <header class="site-header">
         <div class="container header-content">
             <a class="logo" href="index.html" aria-label="SportBook - Ballina">Sport<span>Book</span></a>
-            <nav aria-label="Navigimi kryesor">
+            <nav id="main-nav" aria-label="Navigimi kryesor">
                 <ul class="nav-links">
                     <li><a href="index.html" >Home</a></li>
                     <li><a href="bookingsPage.html">Rezervimet</a></li>
@@ -34,7 +35,7 @@
             <img src="assets/images/BlankProfilePicture.png" alt="">
             <div class="DividingLine"></div>
             <div class="ProfileTopText">
-                <h1>First_User</h1>
+                <h2>First_User</h2>
                 <p>user.user79001</p>
                 <img src="assets/images/BronzeMedal.png" alt="">
             </div>
@@ -42,8 +43,7 @@
 
         <section class="ProfileBottomSection">
             <div class="ProfileBottomTitle">
-                <h3>Te dhenat personale</h3>
-                <span class="material-symbols-outlined">edit_square</span>
+                <h3>Të dhënat personale</h3>
             </div>
             <div class="ProfileBottomText">
                 <p class="ProfileBottomParagraph"><span>Emri:</span>User</p>
@@ -53,7 +53,7 @@
         </section>
 
         <section class="ProfileLogOutSection">
-            <button class="button profileButton">Log Out</button>
+            <a class="button profileButton" href="login.html">Dil</a>
         </section>
     </main>
 
