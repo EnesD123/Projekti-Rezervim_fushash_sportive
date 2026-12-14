@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/bookingsPage.css">
     <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/login.css">
 
     <link rel="stylesheet" href="css/responsive.css">
     <script src="js/navigation.js" defer></script>
@@ -33,29 +34,80 @@
             <h1 class="Title">Rezervimet</h1>
         </section>
 
-        <div class="TabsTextSection" role="group" aria-label="Filtro rezervimet">
-            <button type="button" aria-pressed="true">Të gjitha</button>
-            <button type="button" aria-pressed="false">Aktive</button>
-            <button type="button" aria-pressed="false">Të anuluara</button>
-        </div>
-
-        <section class="BookingCardsSection">
-            <p id="EmptyBookings" hidden>Nuk ka rezervime në këtë kategori.</p>
-            <section class="CardsSectionContainer">
-                <div class="BookingCard field-card">
-                    <img src="assets/images/football.jpg" alt="Bar i gjelber me vije te bardhe ne nje fushe futbolli" width="1400" height="933" loading="lazy">
-                    <div class="field-content">
-                        <span class="sport-label">Futboll</span>
-                        <h3>Arena e Futbollit</h3>
-                        <p class="field-location">Prishtinë, Kosovë</p>
-                        <p><span id="BookingStatus" role="status">Rezervim shembull</span> · 23 dhjetor</p>
-                        <div class="field-bottom">
-                            <p class="field-price"><strong>30 €</strong> / orë</p>
-                            <button class="button button-small bookingButton" type="button">Anulo</button>
-                        </div>
-                    </div>
+        <section class="BookingFormSection" aria-labelledby="BookingFormTitle">
+            <h2 id="BookingFormTitle">Rezervo nje fushe</h2>
+            <p class="FormNote">Rezervimi eshte demonstrues dhe humbet kur rifreskohet faqja.</p>
+            <form class="BookingForm" id="BookingForm" method="post" novalidate>
+                <div class="LoginField">
+                    <label for="BookingField">Fusha</label>
+                    <select id="BookingField" name="fusha" aria-describedby="BookingError" required>
+                        <option value="">Zgjidh fushen</option>
+                        <option value="futboll">Arena e Futbollit - Prishtine</option>
+                        <option value="basketboll">Qendra e Basketbollit - Prizren</option>
+                        <option value="tenis">Klubi i Tenisit - Peje</option>
+                    </select>
                 </div>
-            </section>
+                <div class="LoginField">
+                    <label for="BookingSport">Sporti</label>
+                    <select id="BookingSport" name="sporti" aria-describedby="BookingError" required>
+                        <option value="">Zgjidh sportin</option>
+                        <option value="futboll">Futboll</option>
+                        <option value="basketboll">Basketboll</option>
+                        <option value="tenis">Tenis</option>
+                    </select>
+                </div>
+                <div class="LoginField">
+                    <label for="BookingDate">Data</label>
+                    <input type="date" id="BookingDate" name="data" aria-describedby="BookingError" required>
+                </div>
+                <div class="LoginField">
+                    <label for="BookingTime">Ora e fillimit</label>
+                    <input type="time" id="BookingTime" name="ora" aria-describedby="BookingError" required>
+                </div>
+                <div class="LoginField">
+                    <label for="BookingDuration">Kohezgjatja ne ore</label>
+                    <input type="number" id="BookingDuration" name="kohezgjatja" min="0" step="any" placeholder="1" aria-describedby="BookingError" required>
+                </div>
+                <div class="FormActions BookingActions">
+                    <button class="button" type="submit">Shto rezervimin</button>
+                    <a class="button ButtonSecondary" href="myAccountPage.html">Shiko llogarine</a>
+                </div>
+            </form>
+            <p class="FormError" id="BookingError" role="alert"></p>
+            <p class="FormSuccess" id="BookingSummary" role="status" hidden></p>
+        </section>
+
+        <section class="BookingListSection" aria-labelledby="BookingListTitle">
+            <h2 id="BookingListTitle">Lista e rezervimeve</h2>
+            <div class="TabsTextSection" role="group" aria-label="Filtro rezervimet">
+                <button type="button" data-filter="all" aria-pressed="true">Te gjitha</button>
+                <button type="button" data-filter="active" aria-pressed="false">Aktive</button>
+                <button type="button" data-filter="cancelled" aria-pressed="false">Te anuluara</button>
+            </div>
+
+            <div class="BookingCardsSection">
+                <p id="EmptyBookings" hidden>Nuk ka rezervime ne kete kategori.</p>
+                <div class="BookingList" id="BookingList">
+                    <article class="CardsSectionContainer" data-status="active">
+                        <div class="BookingCard field-card">
+                            <img src="assets/images/football.jpg" alt="Bar i gjelber me vije te bardhe ne nje fushe futbolli" width="1400" height="933" loading="lazy">
+                            <div class="field-content">
+                                <span class="sport-label">Futboll</span>
+                                <h3>Arena e Futbollit</h3>
+                                <p class="field-location">Prishtine, Kosove</p>
+                                <p class="BookingStatus" role="status">Rezervim shembull</p>
+                                <p class="BookingDate">Data: 23.12.2026</p>
+                                <p class="BookingTime">Ora: 18:00</p>
+                                <p class="BookingDuration">Kohezgjatja: 1 ore</p>
+                                <div class="field-bottom">
+                                    <p class="field-price"><strong>30.00 €</strong> gjithsej</p>
+                                    <button class="button button-small bookingButton" type="button">Anulo</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
     </main>
 

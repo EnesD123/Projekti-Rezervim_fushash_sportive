@@ -27,6 +27,7 @@
 }
 
 .CardsSectionContainer {
+    flex: 1 1 280px;
     max-width: 400px;
 }
 
@@ -39,4 +40,45 @@
 
 .bookingButton:hover{
     background-color: rgb(152, 46, 56);
+}
+
+.BookingFormSection, .BookingListSection, .BookingCardsSection{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.BookingFormSection{
+    padding: 25px;
+    background-color: #15232e;
+    border: 1px solid #2a3d49;
+    border-radius: 12px;
+}
+
+.BookingForm, .BookingList{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.BookingForm .LoginField{
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+.BookingForm input[type="date"], .BookingForm input[type="time"]{
+    color-scheme: dark;
+}
+
+.BookingActions{
+    flex-basis: 100%;
+}
+
+.BookingCard{
+    height: 100%;
+}
+
+.BookingStatus{
+    color: #8bddcb;
+    margin-bottom: 8px;
 }

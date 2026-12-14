@@ -48,7 +48,7 @@
           <label for="EmriInput">Emri</label>
           <input
             type="text"
-            placeholder="Vendos emrin tënd"
+            placeholder="Vendos emrin tend"
             name="Emri"
             id="EmriInput" autocomplete="name"
             aria-describedby="EmriError"
@@ -65,7 +65,7 @@
           <label for="EmailInput">Email</label>
           <input
             type="email"
-            placeholder="Vendos emailin tënd"
+            placeholder="Vendos emailin tend"
             name="Email"
             id="EmailInput" autocomplete="email"
             aria-describedby="EmailError"
@@ -79,10 +79,10 @@
         </div>
 
         <div class="RegisterInputGroup LoginField">
-          <label for="PasswordInput">Fjalëkalimi</label>
+          <label for="PasswordInput">Fjalekalimi</label>
           <input
             type="password"
-            placeholder="Vendos fjalëkalimin tënd"
+            placeholder="Vendos fjalekalimin tend"
             name="Password"
             id="PasswordInput" autocomplete="new-password"
             aria-describedby="PasswordError"
@@ -96,10 +96,10 @@
         </div>
 
         <div class="RegisterInputGroup LoginField">
-          <label for="KonfirmoPasswordInput">Konfirmo fjalëkalimin</label>
+          <label for="KonfirmoPasswordInput">Konfirmo fjalekalimin</label>
           <input
             type="password"
-            placeholder="Konfirmo fjalëkalimin"
+            placeholder="Konfirmo fjalekalimin"
             name="KonfirmoPassword"
             id="KonfirmoPasswordInput" autocomplete="new-password"
             aria-describedby="KonfirmoPasswordError"
@@ -112,60 +112,46 @@
           ></small>
         </div>
 
-        <fieldset class="RegisterInputGroup LoginField">
-          <legend>Sporti i preferuar</legend>
+        <div class="RegisterInputGroup LoginField">
+          <label for="PreferredSport">Sporti i preferuar</label>
+          <select id="PreferredSport" name="sporti" aria-describedby="SportError" required>
+            <option value="">Zgjidh sportin</option>
+            <option value="futboll">Futboll</option>
+            <option value="basketboll">Basketboll</option>
+            <option value="tenis">Tenis</option>
+          </select>
+          <small class="RegisterError" id="SportError" aria-live="polite"></small>
+        </div>
 
-          <div class="RegisterCheckBoxSection">
-            <div class="RegisterCheckBox">
-              <label for="FootballCheck">Futboll</label>
-              <input
-                type="checkbox"
-                name="FootballCheck"
-                id="FootballCheck"
-                aria-describedby="SportError"
-              />
-            </div>
+        <div class="RegisterInputGroup">
+          <label class="RegisterTerms" for="AcceptTerms">
+            <input type="checkbox" id="AcceptTerms" name="kushtet" aria-describedby="TermsError" required>
+            I pranoj kushtet e perdorimit.
+          </label>
+          <small class="RegisterError" id="TermsError" aria-live="polite"></small>
+        </div>
 
-            <div class="RegisterCheckBox">
-              <label for="BasketballCheck">Basketboll</label>
-              <input
-                type="checkbox"
-                name="BasketballCheck"
-                id="BasketballCheck"
-                aria-describedby="SportError"
-              />
-            </div>
-
-            <div class="RegisterCheckBox">
-              <label for="TenisCheck">Tenis</label>
-              <input
-                type="checkbox"
-                name="TenisCheck"
-                id="TenisCheck"
-                aria-describedby="SportError"
-              />
-            </div>
-          </div>
-
-          <small
-            class="RegisterError"
-            id="SportError"
-            aria-live="polite"
-          ></small>
-        </fieldset>
-
-        <section class="RegisterButtonSection">
+        <div class="RegisterButtonSection">
           <button class="button RegisterButton" type="submit">
             Regjistrohu
           </button>
-        </section>
+        </div>
         <p id="RegisterSuccess" role="status" hidden>
-          Të dhënat janë të sakta. Ky është një demonstrim dhe llogaria nuk ruhet.
+          Te dhenat jane te sakta. Ky eshte nje demonstrim dhe llogaria nuk ruhet.
           <a class="text-link" href="login.html">Kalo te hyrja</a>
         </p>
       </form>
 
       <script src="js/registerPage.js" defer></script>
     </main>
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <a class="logo" href="index.html">Sport<span>Book</span></a>
+          <p>Vendi ku fillon loja juaj.</p>
+        </div>
+        <p>&copy; 2026 SportBook. Projekt studentor.</p>
+      </div>
+    </footer>
   </body>
 </html>

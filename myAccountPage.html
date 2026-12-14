@@ -7,8 +7,10 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/myAccountPage.css">
+    <link rel="stylesheet" href="css/login.css">
     <link rel="stylesheet" href="css/responsive.css">
     <script src="js/navigation.js" defer></script>
+    <script src="js/account.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -35,7 +37,7 @@
             <img src="assets/images/BlankProfilePicture.png" alt="">
             <div class="DividingLine"></div>
             <div class="ProfileTopText">
-                <h2>First_User</h2>
+                <h2 id="ProfileNameTitle">First_User</h2>
                 <p>user.user79001</p>
                 <img src="assets/images/BronzeMedal.png" alt="">
             </div>
@@ -43,13 +45,59 @@
 
         <section class="ProfileBottomSection">
             <div class="ProfileBottomTitle">
-                <h3>Të dhënat personale</h3>
+                <h3>Te dhenat personale</h3>
+                <button class="button button-small" id="EditProfile" type="button" aria-expanded="false" aria-controls="ProfileEditor">Ndrysho profilin</button>
             </div>
             <div class="ProfileBottomText">
-                <p class="ProfileBottomParagraph"><span>Emri:</span>User</p>
-                <p class="ProfileBottomParagraph"><span>Email:</span>user145@gmail.com</p>
-                <p class="ProfileBottomParagraph"><span>Nr. Telefonit:</span>+383 044 483 730</p>
+                <p class="ProfileBottomParagraph"><span>Emri:</span><span class="ProfileValue" id="ProfileName">User</span></p>
+                <p class="ProfileBottomParagraph"><span>Email:</span><span class="ProfileValue" id="ProfileEmail">user145@gmail.com</span></p>
+                <p class="ProfileBottomParagraph"><span>Nr. Telefonit:</span><span class="ProfileValue" id="ProfilePhone">+383 044 483 730</span></p>
             </div>
+            <p class="FormNote">Profil demonstrues. Ndryshimet vlejne vetem deri ne rifreskimin e faqes.</p>
+            <div id="ProfileEditor" hidden>
+                <form class="ProfileForm" id="ProfileForm" method="post" novalidate>
+                    <div class="LoginField">
+                        <label for="ProfileNameInput">Emri</label>
+                        <input type="text" id="ProfileNameInput" name="emri" autocomplete="name" aria-describedby="ProfileError" required>
+                    </div>
+                    <div class="LoginField">
+                        <label for="ProfileEmailInput">Email</label>
+                        <input type="email" id="ProfileEmailInput" name="email" autocomplete="email" aria-describedby="ProfileError" required>
+                    </div>
+                    <div class="LoginField">
+                        <label for="ProfilePhoneInput">Numri i telefonit</label>
+                        <input type="tel" id="ProfilePhoneInput" name="telefoni" autocomplete="tel" aria-describedby="ProfileError" required>
+                    </div>
+                    <p class="FormError" id="ProfileError" role="alert"></p>
+                    <div class="FormActions">
+                        <button class="button" type="submit">Ruaj ndryshimet</button>
+                        <button class="button ButtonSecondary" id="CancelProfile" type="button">Anulo</button>
+                    </div>
+                </form>
+            </div>
+            <p class="FormSuccess" id="ProfileSaved" role="status" hidden></p>
+        </section>
+
+        <section class="ProfileBookingsSection" aria-labelledby="ProfileBookingsTitle">
+            <h2 id="ProfileBookingsTitle">Rezervimet shembull</h2>
+            <p class="FormNote">Te dhena ilustruese te profilit, te ndara nga rezervimet qe provon te faqja Rezervimet.</p>
+            <ul class="ProfileBookingList">
+                <li>
+                    <h3>Arena e Futbollit</h3>
+                    <p>Futboll - Prishtine</p>
+                    <p>Data: 23.12.2026</p>
+                    <p>Ora: 18:00</p>
+                    <p>Kohezgjatja: 1 ore</p>
+                </li>
+                <li>
+                    <h3>Klubi i Tenisit</h3>
+                    <p>Tenis - Peje</p>
+                    <p>Data: 24.12.2026</p>
+                    <p>Ora: 16:30</p>
+                    <p>Kohezgjatja: 2 ore</p>
+                </li>
+            </ul>
+            <a class="text-link" href="bookingsPage.html">Shiko faqen e rezervimeve</a>
         </section>
 
         <section class="ProfileLogOutSection">

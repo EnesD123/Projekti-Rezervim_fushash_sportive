@@ -10,7 +10,7 @@ menuToggle.innerHTML = `
 
 function setMenuOpen(open) {
     menuToggle.setAttribute("aria-expanded", String(open));
-    menuToggle.setAttribute("aria-label", open ? "Mbyll menunë" : "Hap menunë");
+    menuToggle.setAttribute("aria-label", open ? "Mbyll menune" : "Hap menune");
     menuToggle.querySelector("path").setAttribute("d", open
         ? "M5 5L19 19M19 5L5 19"
         : "M3 5H21M3 12H21M3 19H21");

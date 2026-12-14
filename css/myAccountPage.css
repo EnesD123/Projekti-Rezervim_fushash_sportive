@@ -22,6 +22,9 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
 }
 
 .ProfileTopText p{
@@ -72,4 +75,61 @@
 
 .profileButton:hover{
     background-color: rgb(152, 46, 56);
+}
+
+.ProfileBottomTitle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.ProfileBottomTitle button{
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.ProfileBottomParagraph .ProfileValue{
+    color: #bac0c2;
+    font-weight: 400;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.ProfileForm{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 580px;
+    padding: 25px;
+    border: 1px solid #2a3d49;
+    border-radius: 12px;
+    background-color: #15232e;
+}
+
+.ProfileBookingsSection{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ProfileBookingList{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.ProfileBookingList li{
+    flex: 1 1 260px;
+    min-width: 0;
+    padding: 25px;
+    border: 1px solid #2a3d49;
+    border-radius: 12px;
+    background-color: #15232e;
+}
+
+.ProfileBookingList h3{
+    margin-bottom: 10px;
 }

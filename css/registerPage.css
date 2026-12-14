@@ -13,20 +13,14 @@
     gap: 30px;
 }
 
-.RegisterCheckBoxSection{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 24px;
-}
-
 .RegisterInputGroup{
     min-width: 0;
 }
 
-.RegisterCheckBox{
+.RegisterTerms{
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 12px;
     min-height: 44px;
 }
 
@@ -36,30 +30,22 @@
     cursor: pointer;
 }
 
-.RegisterCheckBox input[type="checkbox"] {
+.RegisterTerms input[type="checkbox"] {
+    flex-shrink: 0;
     width: 20px;
     height: 20px;
     accent-color: #69cfbd;
 }
 
-.RegisterMain fieldset{
-    border: none;
-}
-
-legend{
-    font-size: 18px;
-    font-weight: 600;
-}
-
 .RegisterError {
-    color: #b91c1c;
-    font-size: 0.875rem;
+    color: #ff9da7;
+    font-size: 16px;
 }
 
 .RegisterError:empty {
     display: none;
 }
 
-#RegisterForm input[aria-invalid="true"]:not([type="checkbox"]) {
-    border-color: #b91c1c;
+#RegisterForm input[aria-invalid="true"], #RegisterForm select[aria-invalid="true"] {
+    border-color: #ff9da7;
 }

@@ -5,27 +5,13 @@ const email = document.getElementById("EmailInput");
 const password = document.getElementById("PasswordInput");
 const konfirmoPassword = document.getElementById("KonfirmoPasswordInput");
 
-const sportet = [...registerForm.querySelectorAll(
-    ".RegisterCheckBoxSection input[type='checkbox']"
-)];
+const sporti = document.getElementById("PreferredSport");
+const kushtet = document.getElementById("AcceptTerms");
 
 function shfaqGabimin(input, mesazhi) {
     const errorId = input.getAttribute("aria-describedby");
     document.getElementById(errorId).textContent = mesazhi;
     input.setAttribute("aria-invalid", String(Boolean(mesazhi)));
-}
-
-function validoSportet() {
-    const kaSportTeZgjedhur = sportet.some((sporti) => sporti.checked);
-    const mesazhi = kaSportTeZgjedhur ? "" : "Zgjidh të paktën një sport.";
-
-    document.getElementById("SportError").textContent = mesazhi;
-
-    sportet.forEach((sporti) => {
-        sporti.setAttribute("aria-invalid", String(!kaSportTeZgjedhur));
-    });
-
-    return kaSportTeZgjedhur;
 }
 
 const success = document.getElementById("RegisterSuccess");
@@ -36,27 +22,27 @@ registerForm.addEventListener("input", () => {
 registerForm.addEventListener("submit", (event) => {
     event.preventDefault();
     const fushat = [
-        [emri, emri.value.trim() ? "" : "Shkruaj emrin tënd."],
+        [emri, emri.value.trim() ? "" : "Shkruaj emrin tend."],
         [email, email.validity.valueMissing
-            ? "Shkruaj emailin tënd."
-            : email.validity.typeMismatch ? "Shkruaj një email të vlefshëm." : ""],
+            ? "Shkruaj emailin tend."
+            : email.validity.typeMismatch ? "Shkruaj nje email te vlefshem." : ""],
         [password, password.value.trim().length >= 8
-            ? "" : "Shkruaj një fjalëkalim me të paktën 8 karaktere."],
+            ? "" : "Shkruaj nje fjalekalim me te pakten 8 karaktere."],
         [konfirmoPassword, !konfirmoPassword.value
-            ? "Konfirmo fjalëkalimin."
+            ? "Konfirmo fjalekalimin."
             : konfirmoPassword.value !== password.value
-                ? "Fjalëkalimet nuk përputhen."
-                : ""]
+                ? "Fjalekalimet nuk perputhen."
+                : ""],
+        [sporti, sporti.value ? "" : "Zgjidh sportin e preferuar."],
+        [kushtet, kushtet.checked ? "" : "Duhet t'i pranosh kushtet."]
     ];
 
     fushat.forEach(([input, mesazhi]) => shfaqGabimin(input, mesazhi));
 
-    const kaSportTeZgjedhur = validoSportet();
     const fushaMeGabim = fushat.find(([, mesazhi]) => mesazhi);
 
-    success.hidden = Boolean(fushaMeGabim || !kaSportTeZgjedhur);
+    success.hidden = Boolean(fushaMeGabim);
     if (success.hidden) {
-        const inputPerFokus = fushaMeGabim ? fushaMeGabim[0] : sportet[0];
-        inputPerFokus.focus();
+        fushaMeGabim[0].focus();
     }
 });

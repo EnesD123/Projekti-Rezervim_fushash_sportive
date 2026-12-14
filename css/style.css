@@ -22,10 +22,10 @@ a {
     text-decoration: none;
 }
 
-/* a:focus {
-    outline: 3px solid #edbd72;
+a:focus, button:focus {
+    outline: 2px solid #8bddcb;
     outline-offset: 4px;
-} */
+}
 
 .container {
     width: 90%;
@@ -136,4 +136,33 @@ h3 {
     width: 1px;
     border-radius: 20px;
     background-color: #f1f6f8;
+}
+
+.FormError{
+    color: #ff9da7;
+}
+
+.FormSuccess{
+    color: #8bddcb;
+}
+
+.FormNote{
+    color: #bac0c2;
+}
+
+.FormActions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.FormActions button{
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.ButtonSecondary{
+    background-color: transparent;
+    border-color: #7f9197;
 }

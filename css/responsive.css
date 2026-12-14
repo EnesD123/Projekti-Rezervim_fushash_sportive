@@ -241,4 +241,25 @@
     .profileButton, .RegisterButton {
         width: 100%;
     }
+
+    .BookingFormSection, .ProfileForm{
+        padding: 20px;
+    }
+
+    .BookingForm .LoginField{
+        flex-basis: 100%;
+    }
+
+    .BookingFormSection h2, .BookingListSection h2, .ProfileBookingsSection h2{
+        font-size: 26px;
+    }
+
+    .BookingActions, .ProfileForm .FormActions{
+        flex-direction: column;
+    }
+
+    .ProfileBottomTitle{
+        align-items: flex-start;
+        flex-direction: column;
+    }
 }

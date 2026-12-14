@@ -7,6 +7,10 @@ const loginSuccess = document.getElementById("LoginSuccess");
 
 loginForm.noValidate = true;
 
+loginForm.addEventListener("input", function(){
+    loginSuccess.hidden = true;
+});
+
 loginForm.addEventListener("submit", function(event){
     event.preventDefault();
 
